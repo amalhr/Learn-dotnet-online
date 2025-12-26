@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn .NET Online</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Learn .NET Online</h1>
+        <nav>
+            <a href="#lessons">Lessons</a>
+            <a href="#exercises">Exercises</a>
+            <a href="#submit">Submit Solution</a>
+        </nav>
+    </header>
+
+    <section id="lessons">
+        <h2>Lessons</h2>
+        <div id="lessonsList">
+        </div>
+    </section>
+
+    <section id="exercises">
+        <h2>Exercises</h2>
+        <div id="exercisesList">
+        </div>
+    </section>
+
+    <section id="submit">
+        <h2>Submit Your Solution</h2>
+        <form id="solutionForm">
+            <input type="text" name="student_name" placeholder="Your Name" required>
+            <select name="exercise_id" required>
+                <option value="">Select Exercise</option>
+            </select>
+            <textarea name="solution" placeholder="Your Solution" required></textarea>
+            <button type="submit">Submit</button>
+        </form>
+        <p id="formMsg"></p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
